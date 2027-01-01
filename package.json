@@ -1,0 +1,8 @@
+{
+  "name": "abn-launcher",
+  "private": true,
+  "version": "0.6.1",
+  "license": "GPL-3.0-only",
+  "scripts": { "tauri": "tauri", "dev": "tauri dev", "build": "tauri build" },
+  "devDependencies": { "@tauri-apps/cli": "^2" }
+}
