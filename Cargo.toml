@@ -1,0 +1,6 @@
+[package]
+name = "stillmotion-studio"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Early-stage motion processing toolkit for accessible animation workflows"
